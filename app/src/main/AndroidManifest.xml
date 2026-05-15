@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:name=".HastaShilpaApplication"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Hasta-Shilpa"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.HastaShilpa">
+
+        <activity
+            android:name=".activities.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".activities.RegisterActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activities.SplashActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activities.HomeActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activities.DesignTrendsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activities.BlueprintActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activities.MaterialTrackerActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activities.PriceSuggesterActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activities.MarketplaceActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

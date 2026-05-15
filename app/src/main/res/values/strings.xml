@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Hasta-Shilpa</string>
+    <string name="tagline">Traditional Skills with Modern Designs</string>
+    <string name="design_trends">Design Trends</string>
+    <string name="blueprint_library">Blueprint Library</string>
+    <string name="material_tracker">Material Tracker</string>
+    <string name="price_suggester">Price Suggester</string>
+    <string name="marketplace">Marketplace</string>
+    <string name="view_blueprint">View Blueprint</string>
+    <string name="download_blueprint">Download Blueprint</string>
+    <string name="calculate">Calculate</string>
+    <string name="save_record">Save Record</string>
+    <string name="design_trends_soon">Design Trends - Coming Soon</string>
+    <string name="blueprint_soon">Blueprint - Coming Soon</string>
+    <string name="material_tracker_soon">Material Tracker - Coming Soon</string>
+    <string name="price_suggester_soon">Price Suggester - Coming Soon</string>
+    <string name="marketplace_soon">Marketplace - Coming Soon</string>
+    <string name="list_for_sale">List for Sale</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="create_account">Create Account</string>
+    <string name="dont_have_account">Don\'t have an account? Register</string>
+    <string name="already_have_account">Already have an account? Login</string>
+</resources>
